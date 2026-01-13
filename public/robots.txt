@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://funcept-3d1488bd.zappy5.app/sitemap.xml

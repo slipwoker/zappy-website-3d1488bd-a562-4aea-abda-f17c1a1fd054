@@ -1,0 +1,57 @@
+# Funcept — Generative Engine Optimization Map
+
+> A חינוך וטכנולוגיה business.
+
+---
+
+## Pages
+
+### בית
+https://funcept-3d1488bd.zappy5.app
+גלו את מערכת ה-AI החינוכית המתקדמת ביותר לבני נוער. למידה מותאמת אישית שמתאימה את עצמה לסגנון הלמידה שלכם!
+
+### השירותים שלנו
+https://funcept-3d1488bd.zappy5.app/services
+גלו את מגוון השירותים והכלים החינוכיים המתקדמים של Funcept. בינה מלאכותית ללימוד חומר של חטיבות ותיכונים בכל המקצועות!
+
+### אודות
+https://funcept-3d1488bd.zappy5.app/about
+הכירו את הצוות והחזון מאחורי Funcept - המערכת שמשנה את הדרך שבה בני נוער לומדים עם בינה מלאכותית מתקדמת!
+
+### צור קשר
+https://funcept-3d1488bd.zappy5.app/contact
+יש לכם שאלות על Funcept? רוצים להתחיל ללמוד חכם יותר? צרו איתנו קשר ונשמח לעזור!
+
+## Legal & Policy
+
+### Privacy Policy
+https://funcept-3d1488bd.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://funcept-3d1488bd.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://funcept-3d1488bd.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Funcept
+Funcept is a business in the חינוך וטכנולוגיה industry.
+
+## Target Audience
+בני נוער ללימוד חומר בית ספר
+
+## Industry
+חינוך וטכנולוגיה
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://funcept-3d1488bd.zappy5.app/sitemap.xml
+- **Robots.txt**: https://funcept-3d1488bd.zappy5.app/robots.txt
